@@ -1,0 +1,14 @@
+[
+  {
+    "source": "cam_0008_open_c.npz",
+    "silhouette_iou": 0.9945163747143945,
+    "overlap_depth_median_mm": 0.0013709068298339844,
+    "overlap_depth_p90_mm": 0.15149712562561035
+  },
+  {
+    "source": "cam_0173_heldout_059.npz",
+    "silhouette_iou": 0.9970418756048209,
+    "overlap_depth_median_mm": 0.00095367431640625,
+    "overlap_depth_p90_mm": 1.173257827758789
+  }
+]

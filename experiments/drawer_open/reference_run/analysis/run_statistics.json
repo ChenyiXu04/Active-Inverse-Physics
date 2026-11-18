@@ -1,0 +1,9 @@
+{
+  "simulation_duration_s": 28.999999999994806,
+  "robot_samples_100Hz": 2900,
+  "hd_observation_count": 174,
+  "peak_tool_contact_resultant_N": 10.683884666236358,
+  "a_action_count": 173,
+  "sensor_noise": "ideal; no added noise",
+  "render_depth_warning": "OpenGL ARB_clip_control unavailable; limited depth accuracy reported by MuJoCo"
+}

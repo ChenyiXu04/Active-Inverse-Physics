@@ -1,0 +1,25 @@
+{
+  "frozen_utc": "2026-11-18T10:40:57.233176+00:00",
+  "files": {
+    "drawer_twin.xml": "3e1871690b6aa2fa0d119be62ef5d886cfa80245e83e327f2c3218815d1cbd02",
+    "parameters.json": "055e6794c390a30775f51f40fd7cd5ac922b9204ebce3ec5c208073a0afacf41"
+  },
+  "validation_protocol": {
+    "new_actions_after_freeze": true,
+    "duration_s": 6,
+    "camera_period_s": 0.1,
+    "force_request_N": [
+      -5,
+      -3,
+      -1,
+      0,
+      1,
+      3,
+      5
+    ],
+    "primary_metric": "Open-loop displacement error under replay of measured contact load",
+    "threshold_rmse_m": 0.005,
+    "threshold_max_m": 0.015,
+    "secondary": "Optional same-command Astribot replay is evaluated separately from force-input replay"
+  }
+}

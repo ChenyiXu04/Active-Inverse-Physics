@@ -1,0 +1,20 @@
+{
+  "test": "Frozen independent MuJoCo model, actual contact-force replay",
+  "camera_count": 61,
+  "duration_s": 5.999999999996675,
+  "rmse_mm": 2.5002913728270006,
+  "max_error_mm": 3.8211601427732833,
+  "final_error_mm": -3.5631432899372872,
+  "observed_q_min_max_m": [
+    2.7561592108815702e-05,
+    0.1373824068229812
+  ],
+  "pass": true,
+  "thresholds": {
+    "rmse_mm": 5,
+    "max_error_mm": 15
+  },
+  "initialization": "First held-out camera displacement and zero velocity after settling; no subsequent state resets",
+  "limitation": "Measured contact forces are supplied from A; this does not test B grasp/contact prediction",
+  "frozen_hashes_verified": true
+}

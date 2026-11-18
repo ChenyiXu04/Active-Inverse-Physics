@@ -1,0 +1,7 @@
+# Exact versions in the successful reproduction environment (Python 3.14.3).
+# These versions require Python >=3.12 overall.
+mujoco==3.16.0
+numpy==2.5.4
+scipy==1.18.1
+Pillow==13.0.0
+matplotlib==3.11.2

@@ -1,0 +1,234 @@
+<mujoco model="astribot_spring_cabinet">
+  <compiler angle="radian" meshdir="robot_meshes" autolimits="true" />
+  <asset>
+    <mesh name="astribot_torso_base_link" content_type="model/stl" file="astribot_torso_base_link.STL" />
+    <mesh name="astribot_torso_link_1" content_type="model/stl" file="astribot_torso_link_1.STL" />
+    <mesh name="astribot_torso_link_2" content_type="model/stl" file="astribot_torso_link_2.STL" />
+    <mesh name="astribot_torso_link_3" content_type="model/stl" file="astribot_torso_link_3.STL" />
+    <mesh name="astribot_torso_link_4" content_type="model/stl" file="astribot_torso_link_4.STL" />
+    <mesh name="astribot_head_base_link" content_type="model/stl" file="astribot_head_base_link.STL" />
+    <mesh name="astribot_head_link_1" content_type="model/stl" file="astribot_head_link_1.STL" />
+    <mesh name="astribot_head_link_2" content_type="model/stl" file="astribot_head_link_2.STL" />
+    <mesh name="astribot_arm_left_base_link" content_type="model/stl" file="astribot_arm_left_base_link.STL" />
+    <mesh name="astribot_arm_link_1" content_type="model/stl" file="astribot_arm_link_1.STL" />
+    <mesh name="astribot_arm_left_link_2" content_type="model/stl" file="astribot_arm_left_link_2.STL" />
+    <mesh name="astribot_arm_link_3" content_type="model/stl" file="astribot_arm_link_3.STL" />
+    <mesh name="astribot_arm_link_4" content_type="model/stl" file="astribot_arm_link_4.STL" />
+    <mesh name="astribot_arm_link_5" content_type="model/stl" file="astribot_arm_link_5.STL" />
+    <mesh name="astribot_arm_link_6" content_type="model/stl" file="astribot_arm_link_6.STL" />
+    <mesh name="astribot_arm_link_7" content_type="model/stl" file="astribot_arm_link_7.STL" />
+    <mesh name="astribot_arm_right_base_link" content_type="model/stl" file="astribot_arm_right_base_link.STL" />
+    <mesh name="astribot_arm_right_link_2" content_type="model/stl" file="astribot_arm_right_link_2.STL" />
+  </asset>
+  <worldbody>
+    <body name="astribot_torso_base" pos="0 0 .12" gravcomp="1">
+      <inertial pos="-0.062784 0.007017 0.035375" quat="0.0268424 0.656485 -0.0421469 0.752682" mass="39.2478" diaginertia="1.4975 1.2199 1.06243" />
+      <geom pos="0 0 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.79216 0.81961 0.93333 1" density="0" mesh="astribot_torso_base_link" name="robot_geom_0" />
+      <geom size="0.3 0.05" pos="0 0 -0.05" type="cylinder" rgba="0.3 0.5 0.8 0.25" name="robot_geom_1" group="3" />
+      <body name="astribot_torso_link_1" pos="0 0 0.12" quat="0.499998 -0.5 0.5 0.500002" gravcomp="1">
+        <inertial pos="-0.15249 0.00021066 -0.0033476" quat="0.488335 0.4894 0.510843 0.510936" mass="7.3766" diaginertia="0.148533 0.14268 0.0286014" />
+        <joint name="astribot_torso_joint_1" range="0 1.4" actuatorfrcrange="-100 100" damping="1" armature=".02" />
+        <geom pos="0 0 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.89804 0.91765 0.92941 1" density="0" mesh="astribot_torso_link_1" name="robot_geom_2" />
+        <geom size="0.1 0.15" pos="-0.15 0 0" quat="0.707388 0 0.706825 0" type="cylinder" rgba="0.3 0.5 0.8 0.25" name="robot_geom_3" group="3" />
+        <body name="astribot_torso_link_2" pos="-0.38 0 0" gravcomp="1">
+          <inertial pos="-0.22214 0.028873 0.00059024" quat="0.0851506 0.715372 -0.0840248 0.688427" mass="5.6183" diaginertia="0.0175257 0.0129591 0.00795872" />
+          <joint name="astribot_torso_joint_2" range="-2.3 0" actuatorfrcrange="-100 100" damping="1" armature=".02" />
+          <geom pos="0 0 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.89804 0.91765 0.92941 1" density="0" mesh="astribot_torso_link_2" name="robot_geom_4" />
+          <geom size="0.1 0.15" pos="-0.15 0.03 0" quat="0.701869 0.0881232 0.70131 -0.0881934" type="cylinder" rgba="0.3 0.5 0.8 0.25" name="robot_geom_5" group="3" />
+          <body name="astribot_torso_link_3" pos="-0.39 0 0" gravcomp="1">
+            <inertial pos="-0.017519 0.00059523 0.00025821" quat="0.00834735 0.708024 0.00970033 0.706073" mass="0.49013" diaginertia="0.000380401 0.000365211 0.000222118" />
+            <joint name="astribot_torso_joint_3" range="0 2.3" actuatorfrcrange="-100 100" damping="1" armature=".02" />
+            <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.89804 0.91765 0.92941 1" density="0" mesh="astribot_torso_link_3" name="robot_geom_6" />
+            <geom size="0.09 0.175" pos="-0.18 0.01 0" quat="0.707388 0 0.706825 0" type="cylinder" rgba="0.3 0.5 0.8 0.25" name="robot_geom_7" group="3" />
+            <body name="astribot_torso_link_4" quat="0.499998 0.5 -0.500002 -0.5" gravcomp="1">
+              <inertial pos="0.00476227 -4.56967e-05 0.242913" quat="0.999954 7.79499e-05 0.00906502 -0.00297425" mass="3.55696" diaginertia="0.0165787 0.0149043 0.0110611" />
+              <joint name="astribot_torso_joint_4" range="-1.5 1.5" actuatorfrcrange="-100 100" damping="1" armature=".02" />
+              <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.898039 0.917647 0.929412 1" density="0" mesh="astribot_torso_link_4" name="robot_geom_8" />
+              <body name="astribot_torso_end_effector" pos="0 0 0.34475" gravcomp="1">
+                <inertial pos="0 0 0" mass="0" diaginertia="0 0 0" />
+                <body name="astribot_head_base_link" pos="0 0 0.1229" gravcomp="1">
+                  <inertial pos="-0.0281625 -0.00023176 -0.0521196" quat="-0.0896106 0.744418 0.0740521 0.657516" mass="0.395414" diaginertia="0.00075049 0.000502077 0.000345863" />
+                  <geom pos="0 0 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.807843 0.843137 0.905882 1" density="0" mesh="astribot_head_base_link" name="robot_geom_9" />
+                  <body name="astribot_head_link_1" gravcomp="1">
+                    <inertial pos="3.191e-05 -0.00038566 -0.0257991" quat="0.710346 -0.0335657 0.0294335 0.702436" mass="0.139106" diaginertia="4.79716e-05 4.56699e-05 3.77084e-05" />
+                    <joint name="astribot_head_joint_1" range="-1.57 1.57" actuatorfrcrange="-100 100" damping="1" armature=".02" />
+                    <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.898039 0.917647 0.929412 1" density="0" mesh="astribot_head_link_1" name="robot_geom_10" />
+                    <body name="astribot_head_link_2" quat="0.707105 -0.707108 0 0" gravcomp="1">
+                      <inertial pos="0.00705824 -0.144726 -0.00061724" quat="0.696314 0.714797 -0.0643815 -0.00814536" mass="0.970124" diaginertia="0.00559994 0.00544762 0.00147305" />
+                      <joint name="astribot_head_joint_2" range="-1.22 1.22" actuatorfrcrange="-100 100" damping="1" armature=".02" />
+                      <geom pos="0 0 0" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.807843 0.843137 0.905882 1" density="0" mesh="astribot_head_link_2" name="robot_geom_11" />
+                      <geom size="0.11" pos="0 -0.15 0" rgba="0.3 0.5 0.8 0.25" name="robot_geom_12" group="3" />
+                      <camera name="onboard_rgbd" mode="fixed" pos="0.105 -0.16 0.0" quat="0.24184476264797525 0.6644630243886747 0.24184476264797525 -0.6644630243886747" fovy="70" />
+                      <site name="onboard_camera_mount" pos="0.105 -0.16 0.0" size=".006" rgba="1 .8 0 0" group="5" />
+                    </body>
+                  </body>
+                </body>
+                <body name="astribot_arm_left_base_link" pos="0 0.06449 0.02348" quat="0.579228 -0.40558 -0.40558 -0.579228" gravcomp="1">
+                  <inertial pos="-0.0430907 -0.018498 -0.0138484" quat="0.64601 0.378991 -0.554579 0.3626" mass="2.22887" diaginertia="0.00574372 0.00409374 0.00278979" />
+                  <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.898039 0.917647 0.929412 1" density="0" mesh="astribot_arm_left_base_link" name="robot_geom_13" />
+                  <body name="astribot_arm_left_link_1" pos="0 0 0.091" gravcomp="1">
+                    <inertial pos="0.00012026 0.00047499 -0.0568256" quat="0.799744 0.00150166 -0.0067332 0.600302" mass="0.599367" diaginertia="0.000653094 0.000647485 0.000501341" />
+                    <joint name="astribot_arm_left_joint_1" range="-3 3" actuatorfrcrange="-265 265" damping="1" armature=".02" />
+                    <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.898039 0.917647 0.929412 1" density="0" mesh="astribot_arm_link_1" name="robot_geom_14" />
+                    <body name="astribot_arm_left_link_2" quat="0.707105 0.707108 0 0" gravcomp="1">
+                      <inertial pos="-0.00396228 0.0349071 0.0427016" quat="0.979046 0.195867 -0.0151095 -0.0536391" mass="1.43695" diaginertia="0.00361844 0.00305818 0.00149762" />
+                      <joint name="astribot_arm_left_joint_2" range="-1.4 0.4" actuatorfrcrange="-265 265" damping="1" armature=".02" />
+                      <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.698039 0.698039 0.698039 1" density="0" mesh="astribot_arm_left_link_2" name="robot_geom_15" />
+                      <body name="astribot_arm_left_link_3" pos="0 0.05 0" quat="0.499998 0.5 -0.500002 -0.5" gravcomp="1">
+                        <inertial pos="0.00531263 0.00020707 0.161367" quat="0.742648 -0.0317888 -0.0338068 0.668072" mass="2.09264" diaginertia="0.0178489 0.0176537 0.00205017" />
+                        <joint name="astribot_arm_left_joint_3" range="-3 1.4" actuatorfrcrange="-132 132" damping="1" armature=".02" />
+                        <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.698039 0.698039 0.698039 1" density="0" mesh="astribot_arm_link_3" name="robot_geom_16" />
+                        <geom size="0.05 0.09" pos="0 0 0.15" type="cylinder" rgba="0.3 0.5 0.8 0.25" name="robot_geom_17" group="3" />
+                        <body name="astribot_arm_left_link_4" pos="0.03 0 0.309" quat="0.707105 -0.707108 0 0" gravcomp="1">
+                          <inertial pos="0.00017294 -0.0126932 0.0019614" quat="0.516854 0.517425 -0.45414 0.508813" mass="0.365879" diaginertia="0.000501311 0.000477171 0.000367278" />
+                          <joint name="astribot_arm_left_joint_4" range="0 2.4" actuatorfrcrange="-142 142" damping="1" armature=".02" />
+                          <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.698039 0.698039 0.698039 1" density="0" mesh="astribot_arm_link_4" name="robot_geom_18" />
+                          <geom size="0.06" rgba="0.3 0.5 0.8 0.25" name="robot_geom_19" group="3" />
+                          <body name="astribot_arm_left_link_5" quat="0.707105 0.707108 0 0" gravcomp="1">
+                            <inertial pos="-0.00032037 -0.00015185 0.153704" quat="0.999961 -0.0068464 0.000823259 0.00549176" mass="1.24085" diaginertia="0.00454095 0.00438988 0.000793736" />
+                            <joint name="astribot_arm_left_joint_5" range="-2 2" actuatorfrcrange="-71 71" damping="1" armature=".02" />
+                            <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.698039 0.698039 0.698039 1" density="0" mesh="astribot_arm_link_5" name="robot_geom_20" />
+                            <geom size="0.05 0.07" pos="0 0 0.14" type="cylinder" rgba="0.3 0.5 0.8 0.25" name="robot_geom_21" group="3" />
+                            <body name="astribot_arm_left_link_6" pos="0 0 0.277" quat="0.707105 -0.707108 0 0" gravcomp="1">
+                              <inertial pos="-0.00010311 1.218e-05 0.00013181" quat="0.99999 0.00126802 -0.0015825 0.00407582" mass="0.224653" diaginertia="0.000164741 0.00015608 8.55488e-05" />
+                              <joint name="astribot_arm_left_joint_6" range="-0.6 0.6" actuatorfrcrange="-20 20" damping="1" armature=".02" />
+                              <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.698039 0.698039 0.698039 1" density="0" mesh="astribot_arm_link_6" name="robot_geom_22" />
+                              <body name="astribot_arm_left_link_7" quat="0.707105 0 0.707108 0" gravcomp="1">
+                                <inertial pos="4.333e-05 -0.00723447 -0.00362428" quat="0.999423 -0.0337864 0.0015616 0.00301617" mass="0.12772" diaginertia="0.000136722 0.000108056 5.83525e-05" />
+                                <joint name="astribot_arm_left_joint_7" range="-1.4 1.4" actuatorfrcrange="-20 20" damping="1" armature=".02" />
+                                <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.898039 0.917647 0.929412 1" density="0" mesh="astribot_arm_link_7" name="robot_geom_23" />
+                                <geom size="0.05" pos="0.006 0 0" rgba="0.3 0.5 0.8 0.25" name="robot_geom_24" group="3" />
+                                <body name="astribot_arm_left_tool_link" gravcomp="1">
+                                  <inertial pos="-0.00019766 -0.107198 0.00190898" quat="0.504745 0.488698 -0.494377 0.511858" mass="0.647629" diaginertia="0.00156593 0.00152445 0.000329368" />
+                                  <body name="astribot_arm_left_end_effector" pos="0 -0.15 0" gravcomp="1">
+                                    <inertial pos="0 0 0" mass="0" diaginertia="0 0 0" />
+                                    <site name="left_tcp" size=".006" rgba=".9 .3 .1 1" />
+                                  </body>
+                                  <geom name="left_placeholder_palm" type="box" pos="0 -.045 0" size=".045 .025 .025" mass="0" rgba=".16 .2 .24 1" group="1" />
+                                  <site name="left_wrist_ft" pos="0 0 0" size=".005" rgba="1 .4 .1 0" />
+                                  <body name="left_finger_a" pos="0.027 -.105 0" gravcomp="1">
+                                    <joint name="left_finger_a" type="slide" axis="1 0 0" range="-.02 .025" damping="2" armature=".002" />
+                                    <geom name="left_finger_a_geom" type="box" size=".006 .04 .012" mass=".025" rgba=".10 .14 .18 1" friction="1 .005 .0001" group="1" />
+                                  </body>
+                                  <body name="left_finger_b" pos="-0.027 -.105 0" gravcomp="1">
+                                    <joint name="left_finger_b" type="slide" axis="-1 0 0" range="-.02 .025" damping="2" armature=".002" />
+                                    <geom name="left_finger_b_geom" type="box" size=".006 .04 .012" mass=".025" rgba=".10 .14 .18 1" friction="1 .005 .0001" group="1" />
+                                  </body>
+                                  <site name="left_grasp_center" pos="0 -.115 0" size=".004" rgba="1 .2 .1 0" />
+                                </body>
+                              </body>
+                            </body>
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+                <body name="astribot_arm_right_base_link" pos="0 -0.06449 0.02348" quat="0.579228 0.40558 -0.40558 0.579228" gravcomp="1">
+                  <inertial pos="-0.0445093 0.0198869 0.00162589" quat="0.331392 0.539971 -0.472695 0.612512" mass="2.22887" diaginertia="0.00583709 0.00403778 0.0028858" />
+                  <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.898039 0.917647 0.929412 1" density="0" mesh="astribot_arm_right_base_link" name="robot_geom_25" />
+                  <body name="astribot_arm_right_link_1" pos="0 0 0.091" gravcomp="1">
+                    <inertial pos="0.00012026 0.00047499 -0.0568256" quat="0.799744 0.00150166 -0.0067332 0.600302" mass="0.599367" diaginertia="0.000653094 0.000647485 0.000501341" />
+                    <joint name="astribot_arm_right_joint_1" range="-3 3" actuatorfrcrange="-265 265" damping="1" armature=".02" />
+                    <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.898039 0.917647 0.929412 1" density="0" mesh="astribot_arm_link_1" name="robot_geom_26" />
+                    <body name="astribot_arm_right_link_2" quat="0.707105 0.707108 0 0" gravcomp="1">
+                      <inertial pos="-0.00384709 0.035021 -0.0405071" quat="0.977722 -0.198255 0.000268653 -0.0689499" mass="1.45811" diaginertia="0.003953 0.0034509 0.001474" />
+                      <joint name="astribot_arm_right_joint_2" range="-1.4 0.4" actuatorfrcrange="-265 265" damping="1" armature=".02" />
+                      <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.698039 0.698039 0.698039 1" density="0" mesh="astribot_arm_right_link_2" name="robot_geom_27" />
+                      <body name="astribot_arm_right_link_3" pos="0 0.05 0" quat="0.499998 0.5 -0.500002 -0.5" gravcomp="1">
+                        <inertial pos="0.00531263 0.00020707 0.161367" quat="0.742648 -0.0317888 -0.0338068 0.668072" mass="2.09264" diaginertia="0.0178489 0.0176537 0.00205017" />
+                        <joint name="astribot_arm_right_joint_3" range="-1.4 3" actuatorfrcrange="-132 132" damping="1" armature=".02" />
+                        <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.698039 0.698039 0.698039 1" density="0" mesh="astribot_arm_link_3" name="robot_geom_28" />
+                        <geom size="0.05 0.09" pos="0 0 0.15" type="cylinder" rgba="0.3 0.5 0.8 0.25" name="robot_geom_29" group="3" />
+                        <body name="astribot_arm_right_link_4" pos="0.03 0 0.309" quat="0.707105 -0.707108 0 0" gravcomp="1">
+                          <inertial pos="0.00017294 -0.0126932 0.0019614" quat="0.516854 0.517425 -0.45414 0.508813" mass="0.365879" diaginertia="0.000501311 0.000477171 0.000367278" />
+                          <joint name="astribot_arm_right_joint_4" range="0 2.4" actuatorfrcrange="-142 142" damping="1" armature=".02" />
+                          <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.698039 0.698039 0.698039 1" density="0" mesh="astribot_arm_link_4" name="robot_geom_30" />
+                          <geom size="0.06" rgba="0.3 0.5 0.8 0.25" name="robot_geom_31" group="3" />
+                          <body name="astribot_arm_right_link_5" quat="0.707105 0.707108 0 0" gravcomp="1">
+                            <inertial pos="-0.00032037 -0.00015185 0.153704" quat="0.999961 -0.0068464 0.000823259 0.00549176" mass="1.24085" diaginertia="0.00454095 0.00438988 0.000793736" />
+                            <joint name="astribot_arm_right_joint_5" range="-2 2" actuatorfrcrange="-71 71" damping="1" armature=".02" />
+                            <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.698039 0.698039 0.698039 1" density="0" mesh="astribot_arm_link_5" name="robot_geom_32" />
+                            <geom size="0.05 0.07" pos="0 0 0.14" type="cylinder" rgba="0.3 0.5 0.8 0.25" name="robot_geom_33" group="3" />
+                            <body name="astribot_arm_right_link_6" pos="0 0 0.277" quat="0.707105 -0.707108 0 0" gravcomp="1">
+                              <inertial pos="-0.00010311 1.218e-05 0.00013181" quat="0.99999 0.00126802 -0.0015825 0.00407582" mass="0.224653" diaginertia="0.000164741 0.00015608 8.55488e-05" />
+                              <joint name="astribot_arm_right_joint_6" range="-0.6 0.6" actuatorfrcrange="-20 20" damping="1" armature=".02" />
+                              <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.698039 0.698039 0.698039 1" density="0" mesh="astribot_arm_link_6" name="robot_geom_34" />
+                              <body name="astribot_arm_right_link_7" quat="0.707105 0 0.707108 0" gravcomp="1">
+                                <inertial pos="4.333e-05 -0.00723447 -0.00362428" quat="0.999423 -0.0337864 0.0015616 0.00301617" mass="0.12772" diaginertia="0.000136722 0.000108056 5.83525e-05" />
+                                <joint name="astribot_arm_right_joint_7" range="-1.4 1.4" actuatorfrcrange="-20 20" damping="1" armature=".02" />
+                                <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.898039 0.917647 0.929412 1" density="0" mesh="astribot_arm_link_7" name="robot_geom_35" />
+                                <geom size="0.05" pos="0.006 0 0" rgba="0.3 0.5 0.8 0.25" name="robot_geom_36" group="3" />
+                                <body name="astribot_arm_right_tool_link" gravcomp="1">
+                                  <inertial pos="-0.00019766 -0.107198 0.00190898" quat="0.504745 0.488698 -0.494377 0.511858" mass="0.647629" diaginertia="0.00156593 0.00152445 0.000329368" />
+                                  <body name="astribot_arm_right_end_effector" pos="0 -0.15 0" gravcomp="1">
+                                    <inertial pos="0 0 0" mass="0" diaginertia="0 0 0" />
+                                    <site name="right_tcp" size=".006" rgba=".9 .3 .1 1" />
+                                  </body>
+                                  <geom name="right_placeholder_palm" type="box" pos="0 -.045 0" size=".045 .025 .025" mass="0" rgba=".16 .2 .24 1" group="1" />
+                                  <site name="right_wrist_ft" pos="0 0 0" size=".005" rgba="1 .4 .1 0" />
+                                  <body name="right_finger_a" pos="0.027 -.105 0" gravcomp="1">
+                                    <joint name="right_finger_a" type="slide" axis="1 0 0" range="-.02 .025" damping="2" armature=".002" />
+                                    <geom name="right_finger_a_geom" type="box" size=".006 .04 .012" mass=".025" rgba=".10 .14 .18 1" friction="1 .005 .0001" group="1" />
+                                  </body>
+                                  <body name="right_finger_b" pos="-0.027 -.105 0" gravcomp="1">
+                                    <joint name="right_finger_b" type="slide" axis="-1 0 0" range="-.02 .025" damping="2" armature=".002" />
+                                    <geom name="right_finger_b_geom" type="box" size=".006 .04 .012" mass=".025" rgba=".10 .14 .18 1" friction="1 .005 .0001" group="1" />
+                                  </body>
+                                </body>
+                              </body>
+                            </body>
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <geom name="floor" type="plane" size="3 3 .1" rgba=".85 .87 .88 1" />
+    <light pos="0 -1 3" dir=".2 .2 -1" diffuse=".8 .8 .8" />
+    <light pos="2 1 3" dir="-.3 -.1 -1" diffuse=".5 .5 .5" />
+    </worldbody>
+  <option timestep=".001" integrator="implicitfast" gravity="0 0 -9.81" iterations="100" tolerance="1e-10" />
+  <visual>
+    <global offwidth="1280" offheight="960" />
+    <headlight ambient=".3 .3 .3" diffuse=".6 .6 .6" />
+  </visual>
+  <actuator>
+    <position name="servo_astribot_torso_joint_1" joint="astribot_torso_joint_1" kp="1500" kv="60" ctrlrange="0 1.4" forcerange="-100 100" />
+    <position name="servo_astribot_torso_joint_2" joint="astribot_torso_joint_2" kp="1500" kv="60" ctrlrange="-2.3 0" forcerange="-100 100" />
+    <position name="servo_astribot_torso_joint_3" joint="astribot_torso_joint_3" kp="1500" kv="60" ctrlrange="0 2.3" forcerange="-100 100" />
+    <position name="servo_astribot_torso_joint_4" joint="astribot_torso_joint_4" kp="1500" kv="60" ctrlrange="-1.5 1.5" forcerange="-100 100" />
+    <position name="servo_astribot_head_joint_1" joint="astribot_head_joint_1" kp="500" kv="25" ctrlrange="-1.57 1.57" forcerange="-100 100" />
+    <position name="servo_astribot_head_joint_2" joint="astribot_head_joint_2" kp="500" kv="25" ctrlrange="-1.22 1.22" forcerange="-100 100" />
+    <motor name="servo_astribot_arm_left_joint_1" joint="astribot_arm_left_joint_1" gear="1" ctrlrange="-265 265" forcerange="-265 265" />
+    <motor name="servo_astribot_arm_left_joint_2" joint="astribot_arm_left_joint_2" gear="1" ctrlrange="-265 265" forcerange="-265 265" />
+    <motor name="servo_astribot_arm_left_joint_3" joint="astribot_arm_left_joint_3" gear="1" ctrlrange="-132 132" forcerange="-132 132" />
+    <motor name="servo_astribot_arm_left_joint_4" joint="astribot_arm_left_joint_4" gear="1" ctrlrange="-142 142" forcerange="-142 142" />
+    <motor name="servo_astribot_arm_left_joint_5" joint="astribot_arm_left_joint_5" gear="1" ctrlrange="-71 71" forcerange="-71 71" />
+    <motor name="servo_astribot_arm_left_joint_6" joint="astribot_arm_left_joint_6" gear="1" ctrlrange="-20 20" forcerange="-20 20" />
+    <motor name="servo_astribot_arm_left_joint_7" joint="astribot_arm_left_joint_7" gear="1" ctrlrange="-20 20" forcerange="-20 20" />
+    <position name="servo_astribot_arm_right_joint_1" joint="astribot_arm_right_joint_1" kp="500" kv="25" ctrlrange="-3 3" forcerange="-265 265" />
+    <position name="servo_astribot_arm_right_joint_2" joint="astribot_arm_right_joint_2" kp="500" kv="25" ctrlrange="-1.4 0.4" forcerange="-265 265" />
+    <position name="servo_astribot_arm_right_joint_3" joint="astribot_arm_right_joint_3" kp="500" kv="25" ctrlrange="-1.4 3" forcerange="-132 132" />
+    <position name="servo_astribot_arm_right_joint_4" joint="astribot_arm_right_joint_4" kp="500" kv="25" ctrlrange="0 2.4" forcerange="-142 142" />
+    <position name="servo_astribot_arm_right_joint_5" joint="astribot_arm_right_joint_5" kp="500" kv="25" ctrlrange="-2 2" forcerange="-71 71" />
+    <position name="servo_astribot_arm_right_joint_6" joint="astribot_arm_right_joint_6" kp="500" kv="25" ctrlrange="-0.6 0.6" forcerange="-20 20" />
+    <position name="servo_astribot_arm_right_joint_7" joint="astribot_arm_right_joint_7" kp="500" kv="25" ctrlrange="-1.4 1.4" forcerange="-20 20" />
+    <position name="servo_left_finger_a" joint="left_finger_a" kp="1200" kv="12" ctrlrange="-.02 .025" forcerange="-15 15" />
+    <position name="servo_left_finger_b" joint="left_finger_b" kp="1200" kv="12" ctrlrange="-.02 .025" forcerange="-15 15" />
+    <position name="servo_right_finger_a" joint="right_finger_a" kp="1200" kv="12" ctrlrange="-.02 .025" forcerange="-15 15" />
+    <position name="servo_right_finger_b" joint="right_finger_b" kp="1200" kv="12" ctrlrange="-.02 .025" forcerange="-15 15" />
+  </actuator>
+  <sensor>
+    <force name="left_wrist_force" site="left_wrist_ft" />
+    <torque name="left_wrist_torque" site="left_wrist_ft" />
+    <force name="right_wrist_force" site="right_wrist_ft" />
+    <torque name="right_wrist_torque" site="right_wrist_ft" />
+  </sensor>
+  </mujoco>

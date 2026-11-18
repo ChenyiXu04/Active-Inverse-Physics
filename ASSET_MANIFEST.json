@@ -1,0 +1,182 @@
+[
+  {
+    "path": "assets/astribot/control.py",
+    "origin": "supplied Astribot robot/control.py",
+    "sha256": "9826370bfb16c01c8d321a6dda07d401717cb7d5d11c03d4b742b179b254ab90",
+    "bytes": 2667
+  },
+  {
+    "path": "assets/astribot/contact_load_sensor.py",
+    "origin": "supplied Astribot robot/contact_load_sensor.py",
+    "sha256": "e5685c506f7a693a9b01462984fd260d9fb49cfdbddcd6347cab30ef06cdc289",
+    "bytes": 1676
+  },
+  {
+    "path": "assets/astribot/robot.xml",
+    "origin": "supplied Astribot robot/robot.xml",
+    "sha256": "dbde8e047ebf1e7dff0ca864923174070745d28e35b0a2866361f96e1dcff9d1",
+    "bytes": 26816
+  },
+  {
+    "path": "assets/astribot/tactile.py",
+    "origin": "supplied Astribot robot/tactile.py",
+    "sha256": "265e8956346f7b768a70fff3e071f64565acd11e341ea3160a4c8a02c1962557",
+    "bytes": 2864
+  },
+  {
+    "path": "assets/astribot/robot_env.py",
+    "origin": "supplied Astribot robot/robot_env.py",
+    "sha256": "38d7f16b8f9dda08ff58f8bae085cc4af3d88a35a22afeefbc93741f3fbedd67",
+    "bytes": 8047
+  },
+  {
+    "path": "assets/astribot/onboard_sensor.py",
+    "origin": "supplied Astribot robot/onboard_sensor.py",
+    "sha256": "1ce28cfd0169f5ad1e94a83af72cca93beeae23d0791d7ea636eb77c2ae0727f",
+    "bytes": 2347
+  },
+  {
+    "path": "assets/astribot/robot_meshes/astribot_torso_link_2.STL",
+    "origin": "supplied Astribot robot/robot_meshes/astribot_torso_link_2.STL",
+    "sha256": "30237e4da5116ada620cdeccea5766fc1a3cf152f6f7892ded49f52ae71878a6",
+    "bytes": 8721384
+  },
+  {
+    "path": "assets/astribot/robot_meshes/astribot_torso_link_3.STL",
+    "origin": "supplied Astribot robot/robot_meshes/astribot_torso_link_3.STL",
+    "sha256": "eab30e56b62eb82c185fd601f73d28b3c948975ea427b250a5ce0ff58b2aeaab",
+    "bytes": 2721384
+  },
+  {
+    "path": "assets/astribot/robot_meshes/astribot_torso_link_1.STL",
+    "origin": "supplied Astribot robot/robot_meshes/astribot_torso_link_1.STL",
+    "sha256": "a35f95371318c34c2b61b5003ded18d9bd5af7910a42a052974e1ac02f639783",
+    "bytes": 2927384
+  },
+  {
+    "path": "assets/astribot/robot_meshes/astribot_arm_left_link_2.STL",
+    "origin": "supplied Astribot robot/robot_meshes/astribot_arm_left_link_2.STL",
+    "sha256": "29a31a52440708e5257005fcaa766d782b6e9895a7d641cf96818db5939b72b5",
+    "bytes": 1168184
+  },
+  {
+    "path": "assets/astribot/robot_meshes/astribot_torso_link_4.STL",
+    "origin": "supplied Astribot robot/robot_meshes/astribot_torso_link_4.STL",
+    "sha256": "f0a1e9860d36598beec63562a27f88733216cc7d8db9796274e381b5d90c362c",
+    "bytes": 7149984
+  },
+  {
+    "path": "assets/astribot/robot_meshes/astribot_head_link_2.STL",
+    "origin": "supplied Astribot robot/robot_meshes/astribot_head_link_2.STL",
+    "sha256": "94170698aea56450148d63cfff41daf899de7eab03d9fe716ff22959cca73306",
+    "bytes": 9665084
+  },
+  {
+    "path": "assets/astribot/robot_meshes/astribot_arm_link_1.STL",
+    "origin": "supplied Astribot robot/robot_meshes/astribot_arm_link_1.STL",
+    "sha256": "b6c9d2fb9539f3865c15f86dae8bfd88e23daab3a8136775a7f5e840519a9ccf",
+    "bytes": 160984
+  },
+  {
+    "path": "assets/astribot/robot_meshes/astribot_head_link_1.STL",
+    "origin": "supplied Astribot robot/robot_meshes/astribot_head_link_1.STL",
+    "sha256": "9e9c1792b072579214109d18438caf8594820452319c0bd8dca34e1b23276798",
+    "bytes": 83184
+  },
+  {
+    "path": "assets/astribot/robot_meshes/astribot_arm_right_link_2.STL",
+    "origin": "supplied Astribot robot/robot_meshes/astribot_arm_right_link_2.STL",
+    "sha256": "9074ba1114c0d0fb9f950c678689f5e2536beadf84c8b24a872165c84066583d",
+    "bytes": 1170384
+  },
+  {
+    "path": "assets/astribot/robot_meshes/astribot_arm_link_3.STL",
+    "origin": "supplied Astribot robot/robot_meshes/astribot_arm_link_3.STL",
+    "sha256": "a8d48fa6ed9eae1d1b85be42937c9f162fb9039a630943f8fae9b511c1fb711a",
+    "bytes": 1431884
+  },
+  {
+    "path": "assets/astribot/robot_meshes/astribot_arm_link_7.STL",
+    "origin": "supplied Astribot robot/robot_meshes/astribot_arm_link_7.STL",
+    "sha256": "650d570d2e0d2978fc8b870adf2495e8cd24944b6e3a2da3c0fad0a48db2fd8f",
+    "bytes": 216184
+  },
+  {
+    "path": "assets/astribot/robot_meshes/astribot_arm_link_6.STL",
+    "origin": "supplied Astribot robot/robot_meshes/astribot_arm_link_6.STL",
+    "sha256": "c2a3a57e115c59006eb37ac8dbc28736e2366a048ea2e1545731910ad4c897f7",
+    "bytes": 626484
+  },
+  {
+    "path": "assets/astribot/robot_meshes/astribot_arm_link_4.STL",
+    "origin": "supplied Astribot robot/robot_meshes/astribot_arm_link_4.STL",
+    "sha256": "cf0ae423d242e076a628c4181afcd0f42c677d94f5b31582e79997b5620ac043",
+    "bytes": 325584
+  },
+  {
+    "path": "assets/astribot/robot_meshes/astribot_arm_link_5.STL",
+    "origin": "supplied Astribot robot/robot_meshes/astribot_arm_link_5.STL",
+    "sha256": "a8301d519a7cac044de0e9b1dda82147382aed2d0b64b5c2d7035461464a21ae",
+    "bytes": 1988484
+  },
+  {
+    "path": "assets/astribot/robot_meshes/astribot_head_base_link.STL",
+    "origin": "supplied Astribot robot/robot_meshes/astribot_head_base_link.STL",
+    "sha256": "82a65945d782623b806f4c59f53bfaef39d14bdd5a84f2e21a25867122493242",
+    "bytes": 148284
+  },
+  {
+    "path": "assets/astribot/robot_meshes/astribot_arm_right_base_link.STL",
+    "origin": "supplied Astribot robot/robot_meshes/astribot_arm_right_base_link.STL",
+    "sha256": "a2d63475f85bf98fc0e7569ee5aeb554ff9dc0d6abe10e85b5e58d17c822946e",
+    "bytes": 394684
+  },
+  {
+    "path": "assets/astribot/robot_meshes/astribot_torso_base_link.STL",
+    "origin": "supplied Astribot robot/robot_meshes/astribot_torso_base_link.STL",
+    "sha256": "88d76fa4c7834bb756298db81907c204cfcb7a918eb4e1380fbc07bc894a2a2c",
+    "bytes": 9484534
+  },
+  {
+    "path": "assets/astribot/robot_meshes/astribot_arm_left_base_link.STL",
+    "origin": "supplied Astribot robot/robot_meshes/astribot_arm_left_base_link.STL",
+    "sha256": "f5ce4a1ca6343fa73aac37e9ab1581224eae72b13e906592e253f5b9ff71b7e7",
+    "bytes": 393484
+  },
+  {
+    "path": "assets/metaworld/assets/objects/assets/drawer.xml",
+    "origin": "Meta-World 3.1.1 assets/objects/assets/drawer.xml",
+    "sha256": "420e0ffe5017384cbada6f4619ca3376feb596c02e4dc2bb539cbc1929b457d0",
+    "bytes": 1988
+  },
+  {
+    "path": "assets/metaworld/assets/objects/assets/drawer_dependencies.xml",
+    "origin": "Meta-World 3.1.1 assets/objects/assets/drawer_dependencies.xml",
+    "sha256": "eb9e0218a9e55197b7434386b79d6fe2dad1d311e7d4a5c1c14d6abc591fdaf1",
+    "bytes": 1371
+  },
+  {
+    "path": "assets/metaworld/assets/objects/meshes/drawer/drawer.stl",
+    "origin": "Meta-World 3.1.1 assets/objects/meshes/drawer/drawer.stl",
+    "sha256": "f0daf114a1906faef106737c0fc6b51722c70ccaf277f88e1a2e89136162e593",
+    "bytes": 4684
+  },
+  {
+    "path": "assets/metaworld/assets/objects/meshes/drawer/drawercase.stl",
+    "origin": "Meta-World 3.1.1 assets/objects/meshes/drawer/drawercase.stl",
+    "sha256": "c5df53a728afd63feb684bf408e89d6f379982cc94589f9534af14769b3a331d",
+    "bytes": 5484
+  },
+  {
+    "path": "assets/metaworld/assets/objects/meshes/drawer/drawerhandle.stl",
+    "origin": "Meta-World 3.1.1 assets/objects/meshes/drawer/drawerhandle.stl",
+    "sha256": "5c9b0e1af0eac443b219cf29883ed857cd1b41f7f867ed481e841a309bb84563",
+    "bytes": 36884
+  },
+  {
+    "path": "assets/metaworld/LICENSE",
+    "origin": "Meta-World 3.1.1 LICENSE",
+    "sha256": "a85291ff6ec82ee24b4218644df5d62522562e06acb8f17437513ef2136a3393",
+    "bytes": 1072
+  }
+]

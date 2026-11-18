@@ -1,0 +1,1897 @@
+[
+  {
+    "phase": "approach_from_rgbd",
+    "type": "joint_PD_trajectory_from_robot_IK",
+    "target_position_m": [
+      0.4,
+      0.05,
+      0.84
+    ],
+    "duration_s": 3.0,
+    "ik_position_error_m": 8.715733831651341e-07,
+    "ik_orientation_error_rad": 3.299539560089865e-05
+  },
+  {
+    "phase": "open_fingers",
+    "type": "hold_robot_pose",
+    "duration_s": 0.4,
+    "finger_target_m": 0.015
+  },
+  {
+    "phase": "insert_around_handle",
+    "type": "joint_PD_trajectory_from_robot_IK",
+    "target_position_m": [
+      0.542,
+      0.05,
+      0.84
+    ],
+    "duration_s": 2.0,
+    "ik_position_error_m": 7.603018423092513e-07,
+    "ik_orientation_error_rad": 4.9523296550837086e-06
+  },
+  {
+    "phase": "grasp_handle",
+    "type": "hold_robot_pose",
+    "duration_s": 0.6,
+    "finger_target_m": -0.02
+  },
+  {
+    "phase": "probe_pull_2N",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -2.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.6,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "probe_lateral_1p5N",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      0.0,
+      1.5,
+      0.0
+    ],
+    "duration_s": 0.4,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "pull_3N",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.8,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "explore_pull4_a",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 1.0,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "explore_pull4_b",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 1.0,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "explore_pull4_c",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 1.0,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_000_F+4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_001_F+4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_002_F+4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_003_F+4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_004_F+4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_005_F+3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_006_F+3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_007_F+3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_008_F+3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_009_F+3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_010_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_011_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_012_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_013_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_014_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_015_F+3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_016_F+3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_017_F+3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_018_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_019_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_020_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_021_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_022_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_023_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_024_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_025_F+3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_026_F+3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_027_F+3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_028_F+3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_029_F+3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_030_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_031_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_032_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_033_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_034_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_035_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_036_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_037_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_038_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_039_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_040_F+3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_041_F+3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_042_F+3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_043_F+3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_044_F+3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_045_F+1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_046_F+1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_047_F+1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_048_F+1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_049_F+1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_050_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_051_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_052_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_053_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_054_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_055_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_056_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_057_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_058_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_059_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_060_F-5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_061_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_062_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_063_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_064_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_065_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_066_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_067_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_068_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_069_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_070_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_071_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_072_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_073_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_074_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_075_F+1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_076_F+1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_077_F+1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_078_F+1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_079_F+1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_080_F-5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_081_F-5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_082_F-5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_083_F-5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_084_F-5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_085_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_086_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_087_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_088_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_089_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_090_F+1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_091_F+1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_092_F+1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_093_F+1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_094_F+1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_095_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_096_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_097_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_098_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "train_099_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "explore_closed_end_a",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 1.0,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "explore_closed_end_b",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.6,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "unload_closed_end",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.6,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_000_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_001_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_002_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_003_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_004_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_005_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_006_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_007_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_008_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_009_F-4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_010_F-5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_011_F-5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_012_F-5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_013_F-5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_014_F-5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_015_F+3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_016_F+3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_017_F+3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_018_F+3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_019_F+3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_020_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_021_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_022_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_023_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_024_F+5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_025_F-3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_026_F-3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_027_F-3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_028_F-3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_029_F-3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_030_F+1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_031_F+1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_032_F+1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_033_F+1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_034_F+1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_035_F-1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_036_F-1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_037_F-1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_038_F-1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_039_F-1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_040_F-5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_041_F-5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_042_F-5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_043_F-5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_044_F-5",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -5.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_045_F+1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_046_F+1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_047_F+1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_048_F+1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_049_F+1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_050_F-1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_051_F-1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_052_F-1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_053_F-1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_054_F-1",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_055_F-3",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      -3.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_056_F+4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_057_F+4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_058_F+4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  },
+  {
+    "phase": "heldout_059_F+4",
+    "type": "robot_joint_torque_from_cartesian_force",
+    "requested_world_force_N": [
+      4.0,
+      0.0,
+      0.0
+    ],
+    "duration_s": 0.1,
+    "rotational_stiffness": 2
+  }
+]

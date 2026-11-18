@@ -1,0 +1,350 @@
+{"request": "act", "kind": "move", "position_world_m": [0.4, 0.05, 0.84], "rotation_world": [[0, -1, 0], [0, 0, -1], [1, 0, 0]], "duration_s": 3, "label": "approach_from_rgbd"}
+{"request": "act", "kind": "move", "position_world_m": [0.4, 0.05, 0.84], "rotation_world": [[0, -1, 0], [0, 0, -1], [1, 0, 0]], "duration_s": 3, "label": "approach_from_rgbd"}
+{"request": "camera", "label": "pregrasp"}
+{"request": "act", "kind": "gripper", "target_m": 0.015, "duration_s": 0.4, "label": "open_fingers"}
+{"request": "act", "kind": "move", "position_world_m": [0.542, 0.05, 0.84], "rotation_world": [[0, -1, 0], [0, 0, -1], [1, 0, 0]], "duration_s": 2, "label": "insert_around_handle"}
+{"request": "camera", "label": "handle_insert"}
+{"request": "act", "kind": "gripper", "target_m": -0.02, "duration_s": 0.6, "label": "grasp_handle"}
+{"request": "camera", "label": "grasped"}
+{"request": "act", "kind": "force", "force_world_N": [-2, 0, 0], "duration_s": 0.6, "label": "probe_pull_2N"}
+{"request": "camera", "label": "after_probe_pull"}
+{"request": "act", "kind": "force", "force_world_N": [0, 1.5, 0], "duration_s": 0.4, "label": "probe_lateral_1p5N"}
+{"request": "camera", "label": "after_probe_lateral"}
+{"request": "act", "kind": "force", "force_world_N": [-3, 0, 0], "duration_s": 0.8, "label": "pull_3N"}
+{"request": "camera", "label": "after_pull_3N"}
+{"request": "act", "kind": "force", "force_world_N": [-4, 0, 0], "duration_s": 1, "label": "explore_pull4_a"}
+{"request": "camera", "label": "open_a"}
+{"request": "act", "kind": "force", "force_world_N": [-4, 0, 0], "duration_s": 1, "label": "explore_pull4_b"}
+{"request": "camera", "label": "open_b"}
+{"request": "act", "kind": "force", "force_world_N": [-4, 0, 0], "duration_s": 1, "label": "explore_pull4_c"}
+{"request": "camera", "label": "open_c"}
+{"request": "camera", "label": "train_start"}
+{"request": "observe"}
+{"request": "act", "kind": "force", "force_world_N": [4.0, 0, 0], "duration_s": 0.1, "label": "train_000_F+4"}
+{"request": "camera", "label": "train_000"}
+{"request": "act", "kind": "force", "force_world_N": [4.0, 0, 0], "duration_s": 0.1, "label": "train_001_F+4"}
+{"request": "camera", "label": "train_001"}
+{"request": "act", "kind": "force", "force_world_N": [4.0, 0, 0], "duration_s": 0.1, "label": "train_002_F+4"}
+{"request": "camera", "label": "train_002"}
+{"request": "act", "kind": "force", "force_world_N": [4.0, 0, 0], "duration_s": 0.1, "label": "train_003_F+4"}
+{"request": "camera", "label": "train_003"}
+{"request": "act", "kind": "force", "force_world_N": [4.0, 0, 0], "duration_s": 0.1, "label": "train_004_F+4"}
+{"request": "camera", "label": "train_004"}
+{"request": "act", "kind": "force", "force_world_N": [3.0, 0, 0], "duration_s": 0.1, "label": "train_005_F+3"}
+{"request": "camera", "label": "train_005"}
+{"request": "act", "kind": "force", "force_world_N": [3.0, 0, 0], "duration_s": 0.1, "label": "train_006_F+3"}
+{"request": "camera", "label": "train_006"}
+{"request": "act", "kind": "force", "force_world_N": [3.0, 0, 0], "duration_s": 0.1, "label": "train_007_F+3"}
+{"request": "camera", "label": "train_007"}
+{"request": "act", "kind": "force", "force_world_N": [3.0, 0, 0], "duration_s": 0.1, "label": "train_008_F+3"}
+{"request": "camera", "label": "train_008"}
+{"request": "act", "kind": "force", "force_world_N": [3.0, 0, 0], "duration_s": 0.1, "label": "train_009_F+3"}
+{"request": "camera", "label": "train_009"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "train_010_F+5"}
+{"request": "camera", "label": "train_010"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "train_011_F+5"}
+{"request": "camera", "label": "train_011"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "train_012_F+5"}
+{"request": "camera", "label": "train_012"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "train_013_F+5"}
+{"request": "camera", "label": "train_013"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "train_014_F+5"}
+{"request": "camera", "label": "train_014"}
+{"request": "act", "kind": "force", "force_world_N": [3.0, 0, 0], "duration_s": 0.1, "label": "train_015_F+3"}
+{"request": "camera", "label": "train_015"}
+{"request": "act", "kind": "force", "force_world_N": [3.0, 0, 0], "duration_s": 0.1, "label": "train_016_F+3"}
+{"request": "camera", "label": "train_016"}
+{"request": "act", "kind": "force", "force_world_N": [3.0, 0, 0], "duration_s": 0.1, "label": "train_017_F+3"}
+{"request": "camera", "label": "train_017"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_018_F-4"}
+{"request": "camera", "label": "train_018"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_019_F-4"}
+{"request": "camera", "label": "train_019"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_020_F-4"}
+{"request": "camera", "label": "train_020"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_021_F-4"}
+{"request": "camera", "label": "train_021"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_022_F-4"}
+{"request": "camera", "label": "train_022"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_023_F-4"}
+{"request": "camera", "label": "train_023"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_024_F-4"}
+{"request": "camera", "label": "train_024"}
+{"request": "act", "kind": "force", "force_world_N": [3.0, 0, 0], "duration_s": 0.1, "label": "train_025_F+3"}
+{"request": "camera", "label": "train_025"}
+{"request": "act", "kind": "force", "force_world_N": [3.0, 0, 0], "duration_s": 0.1, "label": "train_026_F+3"}
+{"request": "camera", "label": "train_026"}
+{"request": "act", "kind": "force", "force_world_N": [3.0, 0, 0], "duration_s": 0.1, "label": "train_027_F+3"}
+{"request": "camera", "label": "train_027"}
+{"request": "act", "kind": "force", "force_world_N": [3.0, 0, 0], "duration_s": 0.1, "label": "train_028_F+3"}
+{"request": "camera", "label": "train_028"}
+{"request": "act", "kind": "force", "force_world_N": [3.0, 0, 0], "duration_s": 0.1, "label": "train_029_F+3"}
+{"request": "camera", "label": "train_029"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "train_030_F+5"}
+{"request": "camera", "label": "train_030"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "train_031_F+5"}
+{"request": "camera", "label": "train_031"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "train_032_F+5"}
+{"request": "camera", "label": "train_032"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_033_F-4"}
+{"request": "camera", "label": "train_033"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_034_F-4"}
+{"request": "camera", "label": "train_034"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_035_F-4"}
+{"request": "camera", "label": "train_035"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_036_F-4"}
+{"request": "camera", "label": "train_036"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_037_F-4"}
+{"request": "camera", "label": "train_037"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_038_F-4"}
+{"request": "camera", "label": "train_038"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_039_F-4"}
+{"request": "camera", "label": "train_039"}
+{"request": "act", "kind": "force", "force_world_N": [3.0, 0, 0], "duration_s": 0.1, "label": "train_040_F+3"}
+{"request": "camera", "label": "train_040"}
+{"request": "act", "kind": "force", "force_world_N": [3.0, 0, 0], "duration_s": 0.1, "label": "train_041_F+3"}
+{"request": "camera", "label": "train_041"}
+{"request": "act", "kind": "force", "force_world_N": [3.0, 0, 0], "duration_s": 0.1, "label": "train_042_F+3"}
+{"request": "camera", "label": "train_042"}
+{"request": "act", "kind": "force", "force_world_N": [3.0, 0, 0], "duration_s": 0.1, "label": "train_043_F+3"}
+{"request": "camera", "label": "train_043"}
+{"request": "act", "kind": "force", "force_world_N": [3.0, 0, 0], "duration_s": 0.1, "label": "train_044_F+3"}
+{"request": "camera", "label": "train_044"}
+{"request": "act", "kind": "force", "force_world_N": [1.0, 0, 0], "duration_s": 0.1, "label": "train_045_F+1"}
+{"request": "camera", "label": "train_045"}
+{"request": "act", "kind": "force", "force_world_N": [1.0, 0, 0], "duration_s": 0.1, "label": "train_046_F+1"}
+{"request": "camera", "label": "train_046"}
+{"request": "act", "kind": "force", "force_world_N": [1.0, 0, 0], "duration_s": 0.1, "label": "train_047_F+1"}
+{"request": "camera", "label": "train_047"}
+{"request": "act", "kind": "force", "force_world_N": [1.0, 0, 0], "duration_s": 0.1, "label": "train_048_F+1"}
+{"request": "camera", "label": "train_048"}
+{"request": "act", "kind": "force", "force_world_N": [1.0, 0, 0], "duration_s": 0.1, "label": "train_049_F+1"}
+{"request": "camera", "label": "train_049"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_050_F-4"}
+{"request": "camera", "label": "train_050"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_051_F-4"}
+{"request": "camera", "label": "train_051"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_052_F-4"}
+{"request": "camera", "label": "train_052"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_053_F-4"}
+{"request": "camera", "label": "train_053"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_054_F-4"}
+{"request": "camera", "label": "train_054"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "train_055_F+5"}
+{"request": "camera", "label": "train_055"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "train_056_F+5"}
+{"request": "camera", "label": "train_056"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "train_057_F+5"}
+{"request": "camera", "label": "train_057"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "train_058_F+5"}
+{"request": "camera", "label": "train_058"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "train_059_F+5"}
+{"request": "camera", "label": "train_059"}
+{"request": "act", "kind": "force", "force_world_N": [-5.0, 0, 0], "duration_s": 0.1, "label": "train_060_F-5"}
+{"request": "camera", "label": "train_060"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_061_F-4"}
+{"request": "camera", "label": "train_061"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_062_F-4"}
+{"request": "camera", "label": "train_062"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_063_F-4"}
+{"request": "camera", "label": "train_063"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_064_F-4"}
+{"request": "camera", "label": "train_064"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "train_065_F+5"}
+{"request": "camera", "label": "train_065"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "train_066_F+5"}
+{"request": "camera", "label": "train_066"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "train_067_F+5"}
+{"request": "camera", "label": "train_067"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "train_068_F+5"}
+{"request": "camera", "label": "train_068"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "train_069_F+5"}
+{"request": "camera", "label": "train_069"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_070_F-4"}
+{"request": "camera", "label": "train_070"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_071_F-4"}
+{"request": "camera", "label": "train_071"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_072_F-4"}
+{"request": "camera", "label": "train_072"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_073_F-4"}
+{"request": "camera", "label": "train_073"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_074_F-4"}
+{"request": "camera", "label": "train_074"}
+{"request": "act", "kind": "force", "force_world_N": [1.0, 0, 0], "duration_s": 0.1, "label": "train_075_F+1"}
+{"request": "camera", "label": "train_075"}
+{"request": "act", "kind": "force", "force_world_N": [1.0, 0, 0], "duration_s": 0.1, "label": "train_076_F+1"}
+{"request": "camera", "label": "train_076"}
+{"request": "act", "kind": "force", "force_world_N": [1.0, 0, 0], "duration_s": 0.1, "label": "train_077_F+1"}
+{"request": "camera", "label": "train_077"}
+{"request": "act", "kind": "force", "force_world_N": [1.0, 0, 0], "duration_s": 0.1, "label": "train_078_F+1"}
+{"request": "camera", "label": "train_078"}
+{"request": "act", "kind": "force", "force_world_N": [1.0, 0, 0], "duration_s": 0.1, "label": "train_079_F+1"}
+{"request": "camera", "label": "train_079"}
+{"request": "act", "kind": "force", "force_world_N": [-5.0, 0, 0], "duration_s": 0.1, "label": "train_080_F-5"}
+{"request": "camera", "label": "train_080"}
+{"request": "act", "kind": "force", "force_world_N": [-5.0, 0, 0], "duration_s": 0.1, "label": "train_081_F-5"}
+{"request": "camera", "label": "train_081"}
+{"request": "act", "kind": "force", "force_world_N": [-5.0, 0, 0], "duration_s": 0.1, "label": "train_082_F-5"}
+{"request": "camera", "label": "train_082"}
+{"request": "act", "kind": "force", "force_world_N": [-5.0, 0, 0], "duration_s": 0.1, "label": "train_083_F-5"}
+{"request": "camera", "label": "train_083"}
+{"request": "act", "kind": "force", "force_world_N": [-5.0, 0, 0], "duration_s": 0.1, "label": "train_084_F-5"}
+{"request": "camera", "label": "train_084"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "train_085_F+5"}
+{"request": "camera", "label": "train_085"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "train_086_F+5"}
+{"request": "camera", "label": "train_086"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "train_087_F+5"}
+{"request": "camera", "label": "train_087"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "train_088_F+5"}
+{"request": "camera", "label": "train_088"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "train_089_F+5"}
+{"request": "camera", "label": "train_089"}
+{"request": "act", "kind": "force", "force_world_N": [1.0, 0, 0], "duration_s": 0.1, "label": "train_090_F+1"}
+{"request": "camera", "label": "train_090"}
+{"request": "act", "kind": "force", "force_world_N": [1.0, 0, 0], "duration_s": 0.1, "label": "train_091_F+1"}
+{"request": "camera", "label": "train_091"}
+{"request": "act", "kind": "force", "force_world_N": [1.0, 0, 0], "duration_s": 0.1, "label": "train_092_F+1"}
+{"request": "camera", "label": "train_092"}
+{"request": "act", "kind": "force", "force_world_N": [1.0, 0, 0], "duration_s": 0.1, "label": "train_093_F+1"}
+{"request": "camera", "label": "train_093"}
+{"request": "act", "kind": "force", "force_world_N": [1.0, 0, 0], "duration_s": 0.1, "label": "train_094_F+1"}
+{"request": "camera", "label": "train_094"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_095_F-4"}
+{"request": "camera", "label": "train_095"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_096_F-4"}
+{"request": "camera", "label": "train_096"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_097_F-4"}
+{"request": "camera", "label": "train_097"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_098_F-4"}
+{"request": "camera", "label": "train_098"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "train_099_F-4"}
+{"request": "camera", "label": "train_099"}
+{"request": "act", "kind": "force", "force_world_N": [3, 0, 0], "duration_s": 1.0, "label": "explore_closed_end_a"}
+{"request": "camera", "label": "closed_end_a"}
+{"request": "act", "kind": "force", "force_world_N": [3, 0, 0], "duration_s": 0.6, "label": "explore_closed_end_b"}
+{"request": "camera", "label": "closed_end_b"}
+{"request": "act", "kind": "force", "force_world_N": [0, 0, 0], "duration_s": 0.6, "label": "unload_closed_end"}
+{"request": "camera", "label": "closed_unloaded"}
+{"request": "camera", "label": "heldout_start"}
+{"request": "observe"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "heldout_000_F-4"}
+{"request": "camera", "label": "heldout_000"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "heldout_001_F-4"}
+{"request": "camera", "label": "heldout_001"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "heldout_002_F-4"}
+{"request": "camera", "label": "heldout_002"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "heldout_003_F-4"}
+{"request": "camera", "label": "heldout_003"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "heldout_004_F-4"}
+{"request": "camera", "label": "heldout_004"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "heldout_005_F-4"}
+{"request": "camera", "label": "heldout_005"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "heldout_006_F-4"}
+{"request": "camera", "label": "heldout_006"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "heldout_007_F-4"}
+{"request": "camera", "label": "heldout_007"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "heldout_008_F-4"}
+{"request": "camera", "label": "heldout_008"}
+{"request": "act", "kind": "force", "force_world_N": [-4.0, 0, 0], "duration_s": 0.1, "label": "heldout_009_F-4"}
+{"request": "camera", "label": "heldout_009"}
+{"request": "act", "kind": "force", "force_world_N": [-5.0, 0, 0], "duration_s": 0.1, "label": "heldout_010_F-5"}
+{"request": "camera", "label": "heldout_010"}
+{"request": "act", "kind": "force", "force_world_N": [-5.0, 0, 0], "duration_s": 0.1, "label": "heldout_011_F-5"}
+{"request": "camera", "label": "heldout_011"}
+{"request": "act", "kind": "force", "force_world_N": [-5.0, 0, 0], "duration_s": 0.1, "label": "heldout_012_F-5"}
+{"request": "camera", "label": "heldout_012"}
+{"request": "act", "kind": "force", "force_world_N": [-5.0, 0, 0], "duration_s": 0.1, "label": "heldout_013_F-5"}
+{"request": "camera", "label": "heldout_013"}
+{"request": "act", "kind": "force", "force_world_N": [-5.0, 0, 0], "duration_s": 0.1, "label": "heldout_014_F-5"}
+{"request": "camera", "label": "heldout_014"}
+{"request": "act", "kind": "force", "force_world_N": [3.0, 0, 0], "duration_s": 0.1, "label": "heldout_015_F+3"}
+{"request": "camera", "label": "heldout_015"}
+{"request": "act", "kind": "force", "force_world_N": [3.0, 0, 0], "duration_s": 0.1, "label": "heldout_016_F+3"}
+{"request": "camera", "label": "heldout_016"}
+{"request": "act", "kind": "force", "force_world_N": [3.0, 0, 0], "duration_s": 0.1, "label": "heldout_017_F+3"}
+{"request": "camera", "label": "heldout_017"}
+{"request": "act", "kind": "force", "force_world_N": [3.0, 0, 0], "duration_s": 0.1, "label": "heldout_018_F+3"}
+{"request": "camera", "label": "heldout_018"}
+{"request": "act", "kind": "force", "force_world_N": [3.0, 0, 0], "duration_s": 0.1, "label": "heldout_019_F+3"}
+{"request": "camera", "label": "heldout_019"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "heldout_020_F+5"}
+{"request": "camera", "label": "heldout_020"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "heldout_021_F+5"}
+{"request": "camera", "label": "heldout_021"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "heldout_022_F+5"}
+{"request": "camera", "label": "heldout_022"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "heldout_023_F+5"}
+{"request": "camera", "label": "heldout_023"}
+{"request": "act", "kind": "force", "force_world_N": [5.0, 0, 0], "duration_s": 0.1, "label": "heldout_024_F+5"}
+{"request": "camera", "label": "heldout_024"}
+{"request": "act", "kind": "force", "force_world_N": [-3.0, 0, 0], "duration_s": 0.1, "label": "heldout_025_F-3"}
+{"request": "camera", "label": "heldout_025"}
+{"request": "act", "kind": "force", "force_world_N": [-3.0, 0, 0], "duration_s": 0.1, "label": "heldout_026_F-3"}
+{"request": "camera", "label": "heldout_026"}
+{"request": "act", "kind": "force", "force_world_N": [-3.0, 0, 0], "duration_s": 0.1, "label": "heldout_027_F-3"}
+{"request": "camera", "label": "heldout_027"}
+{"request": "act", "kind": "force", "force_world_N": [-3.0, 0, 0], "duration_s": 0.1, "label": "heldout_028_F-3"}
+{"request": "camera", "label": "heldout_028"}
+{"request": "act", "kind": "force", "force_world_N": [-3.0, 0, 0], "duration_s": 0.1, "label": "heldout_029_F-3"}
+{"request": "camera", "label": "heldout_029"}
+{"request": "act", "kind": "force", "force_world_N": [1.0, 0, 0], "duration_s": 0.1, "label": "heldout_030_F+1"}
+{"request": "camera", "label": "heldout_030"}
+{"request": "act", "kind": "force", "force_world_N": [1.0, 0, 0], "duration_s": 0.1, "label": "heldout_031_F+1"}
+{"request": "camera", "label": "heldout_031"}
+{"request": "act", "kind": "force", "force_world_N": [1.0, 0, 0], "duration_s": 0.1, "label": "heldout_032_F+1"}
+{"request": "camera", "label": "heldout_032"}
+{"request": "act", "kind": "force", "force_world_N": [1.0, 0, 0], "duration_s": 0.1, "label": "heldout_033_F+1"}
+{"request": "camera", "label": "heldout_033"}
+{"request": "act", "kind": "force", "force_world_N": [1.0, 0, 0], "duration_s": 0.1, "label": "heldout_034_F+1"}
+{"request": "camera", "label": "heldout_034"}
+{"request": "act", "kind": "force", "force_world_N": [-1.0, 0, 0], "duration_s": 0.1, "label": "heldout_035_F-1"}
+{"request": "camera", "label": "heldout_035"}
+{"request": "act", "kind": "force", "force_world_N": [-1.0, 0, 0], "duration_s": 0.1, "label": "heldout_036_F-1"}
+{"request": "camera", "label": "heldout_036"}
+{"request": "act", "kind": "force", "force_world_N": [-1.0, 0, 0], "duration_s": 0.1, "label": "heldout_037_F-1"}
+{"request": "camera", "label": "heldout_037"}
+{"request": "act", "kind": "force", "force_world_N": [-1.0, 0, 0], "duration_s": 0.1, "label": "heldout_038_F-1"}
+{"request": "camera", "label": "heldout_038"}
+{"request": "act", "kind": "force", "force_world_N": [-1.0, 0, 0], "duration_s": 0.1, "label": "heldout_039_F-1"}
+{"request": "camera", "label": "heldout_039"}
+{"request": "act", "kind": "force", "force_world_N": [-5.0, 0, 0], "duration_s": 0.1, "label": "heldout_040_F-5"}
+{"request": "camera", "label": "heldout_040"}
+{"request": "act", "kind": "force", "force_world_N": [-5.0, 0, 0], "duration_s": 0.1, "label": "heldout_041_F-5"}
+{"request": "camera", "label": "heldout_041"}
+{"request": "act", "kind": "force", "force_world_N": [-5.0, 0, 0], "duration_s": 0.1, "label": "heldout_042_F-5"}
+{"request": "camera", "label": "heldout_042"}
+{"request": "act", "kind": "force", "force_world_N": [-5.0, 0, 0], "duration_s": 0.1, "label": "heldout_043_F-5"}
+{"request": "camera", "label": "heldout_043"}
+{"request": "act", "kind": "force", "force_world_N": [-5.0, 0, 0], "duration_s": 0.1, "label": "heldout_044_F-5"}
+{"request": "camera", "label": "heldout_044"}
+{"request": "act", "kind": "force", "force_world_N": [1.0, 0, 0], "duration_s": 0.1, "label": "heldout_045_F+1"}
+{"request": "camera", "label": "heldout_045"}
+{"request": "act", "kind": "force", "force_world_N": [1.0, 0, 0], "duration_s": 0.1, "label": "heldout_046_F+1"}
+{"request": "camera", "label": "heldout_046"}
+{"request": "act", "kind": "force", "force_world_N": [1.0, 0, 0], "duration_s": 0.1, "label": "heldout_047_F+1"}
+{"request": "camera", "label": "heldout_047"}
+{"request": "act", "kind": "force", "force_world_N": [1.0, 0, 0], "duration_s": 0.1, "label": "heldout_048_F+1"}
+{"request": "camera", "label": "heldout_048"}
+{"request": "act", "kind": "force", "force_world_N": [1.0, 0, 0], "duration_s": 0.1, "label": "heldout_049_F+1"}
+{"request": "camera", "label": "heldout_049"}
+{"request": "act", "kind": "force", "force_world_N": [-1.0, 0, 0], "duration_s": 0.1, "label": "heldout_050_F-1"}
+{"request": "camera", "label": "heldout_050"}
+{"request": "act", "kind": "force", "force_world_N": [-1.0, 0, 0], "duration_s": 0.1, "label": "heldout_051_F-1"}
+{"request": "camera", "label": "heldout_051"}
+{"request": "act", "kind": "force", "force_world_N": [-1.0, 0, 0], "duration_s": 0.1, "label": "heldout_052_F-1"}
+{"request": "camera", "label": "heldout_052"}
+{"request": "act", "kind": "force", "force_world_N": [-1.0, 0, 0], "duration_s": 0.1, "label": "heldout_053_F-1"}
+{"request": "camera", "label": "heldout_053"}
+{"request": "act", "kind": "force", "force_world_N": [-1.0, 0, 0], "duration_s": 0.1, "label": "heldout_054_F-1"}
+{"request": "camera", "label": "heldout_054"}
+{"request": "act", "kind": "force", "force_world_N": [-3.0, 0, 0], "duration_s": 0.1, "label": "heldout_055_F-3"}
+{"request": "camera", "label": "heldout_055"}
+{"request": "act", "kind": "force", "force_world_N": [4.0, 0, 0], "duration_s": 0.1, "label": "heldout_056_F+4"}
+{"request": "camera", "label": "heldout_056"}
+{"request": "act", "kind": "force", "force_world_N": [4.0, 0, 0], "duration_s": 0.1, "label": "heldout_057_F+4"}
+{"request": "camera", "label": "heldout_057"}
+{"request": "act", "kind": "force", "force_world_N": [4.0, 0, 0], "duration_s": 0.1, "label": "heldout_058_F+4"}
+{"request": "camera", "label": "heldout_058"}
+{"request": "act", "kind": "force", "force_world_N": [4.0, 0, 0], "duration_s": 0.1, "label": "heldout_059_F+4"}
+{"request": "camera", "label": "heldout_059"}

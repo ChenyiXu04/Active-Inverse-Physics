@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-18",
+  "environment": {
+    "python": "3.14.3",
+    "mujoco": "3.16.0",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "Pillow": "13.0.0",
+    "matplotlib": "3.11.2"
+  },
+  "checks": {
+    "original_asset_and_license_hashes": 30,
+    "frozen_model_hashes": 2,
+    "repository_relative_environment_compile": true,
+    "portable_twin_force_replay": true,
+    "fresh_full_experiment_completed": true,
+    "hd_videos_generated": true
+  },
+  "reproduction": {
+    "heldout_force_metrics.json": {
+      "rmse_mm": 2.5002913728270006,
+      "max_error_mm": 3.8211601427732833,
+      "pass": true,
+      "matches_recorded_reference": true
+    },
+    "heldout_robot_metrics.json": {
+      "rmse_mm": 0.5694198098167077,
+      "max_error_mm": 0.8078415405577966,
+      "pass": true,
+      "matches_recorded_reference": true
+    }
+  }
+}

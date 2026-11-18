@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+MUJOCO_LOG.TXT
+runs/
+# Private compiled A scenes and transient simulator state are rebuilt locally.
+**/scene_private.xml
+**/scene.xml
+experiments/drawer_open/reference_run/twin/robot_validation/

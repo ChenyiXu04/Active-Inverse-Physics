@@ -1,0 +1,58 @@
+{
+  "model": "m*qdd + b*qd = measured_force_along_opening_axis + bias; empirical hard stops",
+  "mass_effective_kg": 6.24084122095605,
+  "damping_effective_Ns_m": 2.047698222459108,
+  "force_bias_N": -0.0002507318880372979,
+  "initial_velocity_m_s": -0.08259081190726783,
+  "travel_observed_m": 0.16002641374170457,
+  "training_camera_count": 96,
+  "training_duration_s": 9.499999999998908,
+  "train_rmse_mm": 0.22821664311890108,
+  "train_max_error_mm": 0.5324568760149452,
+  "training_source": "HD head RGB-D panel positions and actual tool contact force, not commanded force",
+  "limitations": [
+    "Effective parameters, not independently measured object mass/material properties",
+    "Hard stop from repeated force-and-image observation; loaded compliance not modeled",
+    "Ideal simulated depth and contact-force sensor without added noise"
+  ],
+  "axis_world": [
+    -1,
+    0,
+    0
+  ],
+  "closed_front_x_m": 0.600000367,
+  "geometry": {
+    "all_visible_green_bounds_m": [
+      [
+        0.4399734046060526,
+        -0.06777667037044818,
+        0.7646258076386167
+      ],
+      [
+        0.7980461884319555,
+        0.16732506859206545,
+        0.9180008974770303
+      ]
+    ],
+    "drawer_y_bounds_m": [
+      -0.049828338860471305,
+      0.14970869912005524
+    ],
+    "drawer_top_m": 0.9000008992060696,
+    "drawer_floor_interior_m": 0.7956000277309707,
+    "drawer_rear_interior_closed_x_m": 0.7644726016618841,
+    "completed_wall_thickness_m": 0.016,
+    "handle_bar_center_m": [
+      0.54,
+      0.05,
+      0.84
+    ],
+    "handle_radius_m": 0.008
+  },
+  "geometry_caveats": [
+    "Hidden underside and back completed with planar walls; not recovered original meshes",
+    "Panel lower edge and handle dimensions rounded at millimeter scale",
+    "Rigid prismatic constraint is an inferred model class",
+    "Rotational inertia is a box approximation and not identified by this experiment"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "test": "Same held-out Astribot joint-torque controller commands in independent B",
+  "completed_actions": 60,
+  "planned_actions": 60,
+  "failure": null,
+  "rmse_mm": 0.5694198098167077,
+  "max_error_mm": 0.8078415405577966,
+  "final_error_mm": -0.5240889207039773,
+  "pass": true,
+  "thresholds": {
+    "rmse_mm": 5,
+    "max_error_mm": 15
+  },
+  "initialization": "Camera q and robot proprioception at validation start; prescribed torso posture; zero initial velocity",
+  "limitation": "Reconstructed contact shape and friction are approximate; no retuning on held-out data"
+}
